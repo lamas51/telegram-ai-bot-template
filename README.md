@@ -9,10 +9,17 @@ Production-ready Telegram bot template — aiogram 3, OpenAI **or** Claude, per-
 - aiogram 3 (async, no threads, no busy loops)
 - Pluggable provider: OpenAI or Anthropic Claude via a single `AIClient` interface
 - Per-user rolling memory (in-process)
+- "Typing…" indicator while the model is generating
+- Automatic splitting of replies above Telegram's 4096 character limit
 - Exponential-backoff retries on rate limits, API errors, and timeouts
 - SIGTERM / SIGINT shutdown — flushes the dispatcher and closes the bot session
 - Typed config with `pydantic-settings` — fails fast on missing keys
 - One-file Dockerfile (multi-stage, non-root) + compose
+
+## Demo
+
+![Demo screenshot](docs/demo.png)
+<!-- TODO: Add screenshot after first run -->
 
 ## Quickstart
 
